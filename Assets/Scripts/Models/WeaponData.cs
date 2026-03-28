@@ -1,16 +1,10 @@
-using UnityEngine;
+using System;
 
-public class WeaponData : MonoBehaviour
+[Serializable]
+public class WeaponData
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+    public int      item_id;
+    public int      damage;
+    public int      sharpness;
+    public string   name;
 }
